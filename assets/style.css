@@ -185,3 +185,9 @@ section{scroll-margin-top:80px}
 .paleta-grafite .sobre__foto{background:#F2C230}.paleta-grafite .sobre__foto span{color:#16171A}.paleta-grafite .sobre__foto::before{background:#16171A;box-shadow:20px 0 0 #16171A,40px 0 0 #16171A}
 .paleta-noite{--papel:#0E1116;--tinta:#EEF0F3;--grafite:#9AA3AE;--linha:#232A33;--acento:#FF7A45;--acento-esc:#F05E24;--sobre-acento:#14100E;--acento-sutil:#FF7A45;--superficie:#161B22;--barra:#1C222A;--ponto:#39424D;--topo-bg:rgba(14,17,22,.86);--forte-bg:#EEF0F3;--forte-txt:#0E1116;--forte-muted:#4D5560;--forte-linha:#D3D7DC;--final-sub:rgba(20,16,14,.75);--sombra:rgba(0,0,0,.7);color-scheme:dark}
 .paleta-noite .oferta--forte li::before{border-color:#F05E24}
+
+.oferta__para{margin-bottom:26px}
+.oferta ul{margin-bottom:28px}
+.oferta__btn{width:100%}
+.oferta{display:flex;flex-direction:column}
+.oferta__btn{margin-top:auto}
